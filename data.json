@@ -3,8 +3,8 @@
  "license": "MITNC-1.0",
  "anchor": "the-shop/mitnc",
  "counts": {
-  "adopters_indexed": 810,
-  "confirmed_license_file": 637,
+  "adopters_indexed": 811,
+  "confirmed_license_file": 638,
   "declared": 173,
   "mention_only_excluded": 149,
   "detail": 25
@@ -251,6 +251,17 @@
    "evidence": "LICENSE",
    "category": "Dev tools & libraries",
    "created_at": "2023-01-15"
+  },
+  {
+   "repo": "8cheh/EAI-Lab",
+   "url": "https://github.com/8cheh/EAI-Lab",
+   "stars": 23,
+   "description": "具身智能实验室 Embodied AI Laboratory — 面向机器人教学与入门科研的 Windows 桌面应用：MuJoCo 物理仿真 + RGB-D 视觉 + 行为克隆/PPO 强化学习全链路闭环",
+   "language": "Python",
+   "evidence_class": "confirmed",
+   "evidence": "LICENSE",
+   "category": "Desktop & OS",
+   "created_at": "2026-12-01"
   },
   {
    "repo": "OpenAgentsInc/psionic",

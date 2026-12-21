@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "license": "MITNC-1.0",
  "anchor": "the-shop/mitnc",
  "counts": {
-  "adopters_indexed": 807,
-  "confirmed_license_file": 634,
+  "adopters_indexed": 810,
+  "confirmed_license_file": 637,
   "declared": 173,
   "mention_only_excluded": 149,
   "detail": 25
@@ -35,11 +35,11 @@
   {
    "repo": "first-fluke/oh-my-agent",
    "url": "https://github.com/first-fluke/oh-my-agent",
-   "stars": 1520,
+   "stars": 1526,
    "description": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates.",
    "language": "TypeScript",
    "evidence_class": "confirmed",
-   "evidence": ".claude-plugin/directory/LICENSE",
+   "evidence": "LICENSE",
    "category": "AI & agents",
    "created_at": "2026-01-30"
   },
@@ -53,6 +53,17 @@
    "evidence": "LICENSE",
    "category": "Creative & media",
    "created_at": "2026-03-01"
+  },
+  {
+   "repo": "yogsoth-ai/de-anthropocentric-research-engine",
+   "url": "https://github.com/yogsoth-ai/de-anthropocentric-research-engine",
+   "stars": 568,
+   "description": "A de-anthropocentric research engine. DARE is a field manual for AI scientists. Free from rigid workflows, agents can invent their own ways to explore the unknown. Humans can focus on the creative work of imagining new questions and using taste to decide which to pursue.",
+   "language": "Markdown",
+   "evidence_class": "confirmed",
+   "evidence": "LICENSE",
+   "category": "AI & agents",
+   "created_at": "2026-02-10"
   },
   {
    "repo": "OpenAgentsInc/openagents",
@@ -79,12 +90,12 @@
   {
    "repo": "first-fluke/fullstack-starter",
    "url": "https://github.com/first-fluke/fullstack-starter",
-   "stars": 234,
+   "stars": 235,
    "description": "Production-ready fullstack monorepo template with Next.js, Litestar, Flutter, Terraform, and mise",
    "language": "TypeScript",
    "evidence_class": "confirmed",
    "evidence": "LICENSE",
-   "category": "Creative & media",
+   "category": "Dev tools & libraries",
    "created_at": "2026-01-07"
   },
   {
@@ -238,7 +249,7 @@
    "language": "TypeScript",
    "evidence_class": "confirmed",
    "evidence": "LICENSE",
-   "category": "Other / uncategorised",
+   "category": "Dev tools & libraries",
    "created_at": "2023-01-15"
   },
   {
@@ -465,11 +476,11 @@
    "repo": "gracefullight/modu-da-ai",
    "url": "https://github.com/gracefullight/modu-da-ai",
    "stars": 5,
-   "description": "모두다아이(모두다AI) · '모두의 AI' 이음큐브·에이닷올·톡톡박사에 한 번에 질문하고 답변을 나란히 비교하는 Chrome 확장",
+   "description": "Chrome extension to ask Korea's three free AI services (EeumCube, A.ll, Dr. TalkTalk) at once and compare answers side by side",
    "language": "TypeScript",
    "evidence_class": "confirmed",
    "evidence": "LICENSE",
-   "category": "Other / uncategorised",
+   "category": "AI & agents",
    "created_at": "2026-12-15"
   },
   {
@@ -1802,6 +1813,28 @@
    "evidence": "LICENSE",
    "category": "Creative & media",
    "created_at": "2022-11-25"
+  },
+  {
+   "repo": "DieJiJi/license-switch",
+   "url": "https://github.com/DieJiJi/license-switch",
+   "stars": 0,
+   "description": "One-command MIT ↔ MITNC switch with safety checkup: contributor/fork detection, traffic-light batch mode, snapshot undo",
+   "language": "Python",
+   "evidence_class": "confirmed",
+   "evidence": "LICENSE",
+   "category": "Dev tools & libraries",
+   "created_at": "2026-12-20"
+  },
+  {
+   "repo": "everest-an/mdhub",
+   "url": "https://github.com/everest-an/mdhub",
+   "stars": 0,
+   "description": "AI knowledge base for teams without GitHub: automatic versions, review & publish, cited AI answers, PDF/Office import-export; live product at app.mdhub.md/workspace/.",
+   "language": "HTML",
+   "evidence_class": "confirmed",
+   "evidence": "LICENSE",
+   "category": "AI & agents",
+   "created_at": "2026-12-20"
   },
   {
    "repo": "filip-rs/megabonk-ios",
